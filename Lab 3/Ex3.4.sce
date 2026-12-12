@@ -1,6 +1,6 @@
 clc; clear;
 
-function [yn, yorigin] = add(x1n, x1origin, x2n, x2origin)
+function [yn, yorigin] = Ex(x1n, x1origin, x2n, x2origin)
 
     n1 = (1:length(x1n)) - x1origin;
     n2 = (1:length(x2n)) - x2origin;
@@ -39,7 +39,7 @@ endfunction
 
 
 // Test
-[yn, yorigin] = add([0 1 3 -2], 1, [1 1 2 3], 2);
+[yn, yorigin] = Ex([0 1 3 -2], 1, [1 1 2 3], 2);
 
 disp("yn = ");
 disp(yn);

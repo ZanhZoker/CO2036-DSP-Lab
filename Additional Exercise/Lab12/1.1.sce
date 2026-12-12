@@ -2,7 +2,7 @@ clear;
 clc;
 
 // ========================================
-// ADDITIONAL EXERCISE 1.1
+// ExITIONAL EXERCISE 1.1
 // ========================================
 
 disp("Exercise 1.1 - Signal Classification");
